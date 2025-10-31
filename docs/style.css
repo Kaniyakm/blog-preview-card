@@ -1,0 +1,110 @@
+/* ===== Root Variables ===== */
+:root {
+  --yellow: hsl(47, 88%, 63%);
+  --white: hsl(0, 0%, 100%);
+  --gray-500: hsl(0, 0%, 42%);
+  --gray-950: hsl(0, 0%, 7%);
+  --font-family: "Figtree", sans-serif;
+}
+
+/* ===== Reset ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ===== Body Layout ===== */
+body {
+  background-color: var(--yellow);
+  font-family: var(--font-family);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* ===== Card ===== */
+.card {
+  background-color: var(--white);
+  border: 1px solid var(--gray-950);
+  border-radius: 1rem;
+  box-shadow: 8px 8px var(--gray-950);
+  width: 340px;
+  padding: 1.5rem;
+}
+
+/* ===== Image ===== */
+.card-image {
+  width: 100%;
+  border-radius: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+/* ===== Tag ===== */
+.tag {
+  background-color: var(--yellow);
+  color: var(--gray-950);
+  font-weight: 800;
+  padding: 0.4rem 0.8rem;
+  border-radius: 0.3rem;
+  display: inline-block;
+  font-size: 0.8rem;
+  margin-bottom: 0.8rem;
+}
+
+/* ===== Date ===== */
+.date {
+  font-size: 0.85rem;
+  color: var(--gray-950);
+  margin-bottom: 1rem;
+}
+
+/* ===== Title ===== */
+.title {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--gray-950);
+  margin-bottom: 0.75rem;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.title:hover,
+.title:focus {
+  color: var(--yellow);
+}
+
+/* ===== Description ===== */
+.description {
+  color: var(--gray-500);
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-bottom: 1.5rem;
+}
+
+/* ===== Author ===== */
+.author {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.author-image {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+}
+
+.author-name {
+  font-weight: 800;
+  color: var(--gray-950);
+  font-size: 0.9rem;
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 375px) {
+  .card {
+    width: 90%;
+  }
+}
